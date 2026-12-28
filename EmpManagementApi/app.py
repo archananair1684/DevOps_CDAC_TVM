@@ -33,7 +33,7 @@ def home():
 
 @app.get("/employees")
 def get_employees():
-    return jsonify(employees)
+    return employees, 200
 
 if __name__ == "__main__":
     app.run(debug=True)
